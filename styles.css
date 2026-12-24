@@ -44,3 +44,12 @@
 .destination-cta .button{margin-top:28px}
 @media(max-width:900px){.airport-grid{grid-template-columns:repeat(3,1fr)}.network-directory{padding-left:6%;padding-right:6%}}
 @media(max-width:650px){.destination-hero{height:440px}.destination-hero-content{padding:112px 7% 0}.destination-hero h1{font-size:59px;letter-spacing:-3px}.network-intro{padding:65px 7%;grid-template-columns:1fr;gap:25px}.network-directory{padding:65px 6% 75px}.directory-heading{display:block}.directory-note{margin-top:18px}.destination-filters{gap:6px}.filter-button{padding:10px 11px;font-size:10px}.airport-grid{grid-template-columns:repeat(2,1fr);gap:9px}.airport-card{padding:17px 14px;min-height:137px}.airport-card h3{font-size:19px}.destination-hero-foot{right:7%;font-size:8px}}
+
+/* Hero heading fix: keep the two intended phrases on their own lines */
+.destination-hero-content{width:100%;max-width:1000px}
+.destination-hero h1{width:100%;max-width:760px}
+.destination-hero h1 br{display:block}
+@media(max-width:650px){
+  .destination-hero-content{width:100%}
+  .destination-hero h1{max-width:100%;font-size:clamp(42px,10vw,59px);letter-spacing:-2.5px}
+}
