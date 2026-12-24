@@ -53,3 +53,22 @@
   .destination-hero-content{width:100%}
   .destination-hero h1{max-width:100%;font-size:clamp(42px,10vw,59px);letter-spacing:-2.5px}
 }
+
+/* Hero heading width fix for homepage and destinations */
+.hero-content,
+.destination-hero-content{
+  width:100%;
+  max-width:none;
+}
+.hero h1,
+.destination-hero h1{
+  width:max-content;
+  max-width:100%;
+  white-space:normal;
+}
+@media(max-width:650px){
+  .hero-content{max-width:none;width:100%;padding:120px 7% 0}
+  .hero h1{font-size:clamp(44px,10vw,59px);letter-spacing:-2.5px}
+  .destination-hero-content{max-width:none;width:100%;padding:112px 7% 0}
+  .destination-hero h1{font-size:clamp(42px,10vw,59px);letter-spacing:-2.5px}
+}
