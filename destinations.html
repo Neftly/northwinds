@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e52b3c">
+  <meta name="description" content="Explore destinations served by Northwinds from our Frankfurt hub.">
+  <title>Destinations — Northwinds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Northwinds home">
+      <img class="brand-emblem" src="northwinds-emblem.png" alt="Northwinds emblem" width="44" height="44">
+      <span class="brand-name">northwinds<span class="brand-period">.</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a class="active" href="destinations.html">Destinations</a>
+      <a href="index.html#experience">The experience</a>
+      <a href="index.html#fleet">Our fleet</a>
+      <a href="index.html#about">About us</a>
+    </nav>
+    <a class="nav-cta" href="index.html#flights">Plan your trip <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="destination-hero">
+      <div class="destination-hero-image"></div>
+      <div class="destination-hero-shade"></div>
+      <div class="destination-hero-content">
+        <p class="eyebrow light">CONNECTED THROUGH FRANKFURT</p>
+        <h1>Go where<br><em>life takes you.</em></h1>
+        <p>From familiar favourites to places waiting to be discovered, explore the Northwinds network.</p>
+      </div>
+      <div class="destination-hero-foot">ONE HUB. A WORLD OF POSSIBILITIES.</div>
+    </section>
+
+    <section class="network-intro">
+      <div>
+        <p class="eyebrow">OUR NETWORK</p>
+        <h2>The world,<br><em>via Frankfurt.</em></h2>
+      </div>
+      <div class="network-intro-copy">
+        <p>Frankfurt is the heart of Northwinds. From our home hub, our network reaches across Europe and connects travellers with destinations further afield.</p>
+        <span class="hub-chip"><span></span> FRANKFURT · FRA — OUR ONLY HUB</span>
+      </div>
+    </section>
+
+    <section class="network-directory">
+      <div class="directory-heading">
+        <div><p class="eyebrow">EXPLORE THE NETWORK</p><h2>Find your <em>destination.</em></h2></div>
+        <p class="directory-note">A selection of destinations visible in the airline simulator. More routes can be added as the network is updated.</p>
+      </div>
+      <div class="destination-filters" role="group" aria-label="Filter destinations">
+        <button class="filter-button active" data-filter="all">All destinations</button>
+        <button class="filter-button" data-filter="europe">Europe</button>
+        <button class="filter-button" data-filter="asia">Asia-Pacific</button>
+        <button class="filter-button" data-filter="americas">Americas</button>
+        <button class="filter-button" data-filter="africa">Africa & Middle East</button>
+      </div>
+      <div class="airport-grid" id="airportGrid">
+        <article class="airport-card" data-region="europe"><span class="airport-country">UNITED KINGDOM</span><h3>London</h3><div><span>Heathrow</span><strong>LHR</strong></div></article>
+        <article class="airport-card" data-region="europe"><span class="airport-country">FRANCE</span><h3>Paris</h3><div><span>Charles de Gaulle</span><strong>CDG</strong></div></article>
+        <article class="airport-card" data-region="europe"><span class="airport-country">NETHERLANDS</span><h3>Amsterdam</h3><div><span>Schiphol</span><strong>AMS</strong></div></article>
+        <article class="airport-card" data-region="europe"><span class="airport-country">ITALY</span><h3>Rome</h3><div><span>Fiumicino</span><strong>FCO</strong></div></article>
+        <article class="airport-card" data-region="europe"><span class="airport-country">SPAIN</span><h3>Madrid</h3><div><span>Adolfo Suárez</span><strong>MAD</strong></div></article>
+        <article class="airport-card" data-region="europe"><span class="airport-country">SWITZERLAND</span><h3>Zurich</h3><div><span>Zurich Airport</span><strong>ZRH</strong></div></article>
+        <article class="airport-card" data-region="europe"><span class="airport-country">LUXEMBOURG</span><h3>Luxembourg</h3><div><span>Luxembourg Airport</span><strong>LUX</strong></div></article>
+        <article class="airport-card" data-region="europe"><span class="airport-country">POLAND</span><h3>Wroclaw</h3><div><span>Copernicus Airport</span><strong>WRO</strong></div></article>
+        <article class="airport-card" data-region="europe"><span class="airport-country">BOSNIA & HERZEGOVINA</span><h3>Sarajevo</h3><div><span>Sarajevo Airport</span><strong>SJJ</strong></div></article>
+        <article class="airport-card" data-region="europe"><span class="airport-country">CZECHIA</span><h3>Brno</h3><div><span>Brno–Tuřany</span><strong>BRQ</strong></div></article>
+        <article class="airport-card" data-region="europe"><span class="airport-country">FINLAND</span><h3>Helsinki</h3><div><span>Helsinki Airport</span><strong>HEL</strong></div></article>
+        <article class="airport-card" data-region="europe"><span class="airport-country">NORWAY</span><h3>Oslo</h3><div><span>Oslo Gardermoen</span><strong>OSL</strong></div></article>
+        <article class="airport-card" data-region="asia"><span class="airport-country">CHINA</span><h3>Beijing</h3><div><span>Capital International</span><strong>PEK</strong></div></article>
+        <article class="airport-card" data-region="asia"><span class="airport-country">HONG KONG</span><h3>Hong Kong</h3><div><span>Hong Kong International</span><strong>HKG</strong></div></article>
+        <article class="airport-card" data-region="asia"><span class="airport-country">MALAYSIA</span><h3>Kuala Lumpur</h3><div><span>Kuala Lumpur International</span><strong>KUL</strong></div></article>
+        <article class="airport-card" data-region="asia"><span class="airport-country">SOUTH KOREA</span><h3>Jeju</h3><div><span>Jeju International</span><strong>CJU</strong></div></article>
+        <article class="airport-card" data-region="asia"><span class="airport-country">GUAM</span><h3>Guam</h3><div><span>Antonio B. Won Pat</span><strong>GUM</strong></div></article>
+        <article class="airport-card" data-region="americas"><span class="airport-country">UNITED STATES</span><h3>New York</h3><div><span>John F. Kennedy</span><strong>JFK</strong></div></article>
+        <article class="airport-card" data-region="americas"><span class="airport-country">UNITED STATES</span><h3>Seattle</h3><div><span>Seattle–Tacoma</span><strong>SEA</strong></div></article>
+        <article class="airport-card" data-region="americas"><span class="airport-country">UNITED STATES</span><h3>Washington</h3><div><span>Dulles International</span><strong>IAD</strong></div></article>
+        <article class="airport-card" data-region="americas"><span class="airport-country">BRAZIL</span><h3>Brasília</h3><div><span>Brasília International</span><strong>BSB</strong></div></article>
+        <article class="airport-card" data-region="americas"><span class="airport-country">ARGENTINA</span><h3>Buenos Aires</h3><div><span>Jorge Newbery</span><strong>AEP</strong></div></article>
+        <article class="airport-card" data-region="africa"><span class="airport-country">EGYPT</span><h3>Cairo</h3><div><span>Cairo International</span><strong>CAI</strong></div></article>
+        <article class="airport-card" data-region="africa"><span class="airport-country">TUNISIA</span><h3>Tunis</h3><div><span>Tunis–Carthage</span><strong>TUN</strong></div></article>
+        <article class="airport-card" data-region="africa"><span class="airport-country">AZERBAIJAN</span><h3>Baku</h3><div><span>Heydar Aliyev</span><strong>GYD</strong></div></article>
+        <article class="airport-card" data-region="africa"><span class="airport-country">EGYPT</span><h3>Marsa Alam</h3><div><span>Marsa Alam International</span><strong>RMF</strong></div></article>
+      </div>
+      <p class="directory-footnote">Destination selection shown for illustration from the screenshots provided. Airport names should be checked against the simulator before final publication.</p>
+    </section>
+
+    <section class="destination-cta">
+      <p class="eyebrow light">YOUR NEXT JOURNEY STARTS HERE</p>
+      <h2>Ready to see<br><em>what's out there?</em></h2>
+      <a class="button button-light" href="index.html#flights">Plan your trip <span>→</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <a class="brand brand-footer" href="index.html"><img class="brand-emblem" src="northwinds-emblem.png" alt="Northwinds emblem" width="44" height="44"><span class="brand-name">northwinds<span class="brand-period">.</span></span></a>
+      <p>A Better Way to Fly.</p>
+      <div class="footer-links"><a href="destinations.html">Destinations</a><a href="index.html#fleet">Our fleet</a><a href="index.html#about">About</a><a href="mailto:hello@flynorthwinds.example">Contact</a></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Northwinds. Concept airline website.</span><span>MADE FOR THE JOURNEY.</span></div>
+  </footer>
+  <script src="script.js"></script>
+  <script>
+    document.querySelectorAll(".filter-button").forEach(button => {
+      button.addEventListener("click", () => {
+        document.querySelectorAll(".filter-button").forEach(item => item.classList.remove("active"));
+        button.classList.add("active");
+        const region = button.dataset.filter;
+        document.querySelectorAll(".airport-card").forEach(card => {
+          card.hidden = region !== "all" && card.dataset.region !== region;
+        });
+      });
+    });
+  </script>
+</body>
+</html>
