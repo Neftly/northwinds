@@ -22,14 +22,6 @@ const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000)
 departure.min = localToday;
 departure.value = localToday;
 
-document.getElementById("swap").addEventListener("click", () => {
-  const from = document.getElementById("from");
-  const to = document.getElementById("to");
-  const oldFrom = from.value;
-  from.value = to.value;
-  to.value = oldFrom;
-});
-
 document.getElementById("flightForm").addEventListener("submit", event => {
   event.preventDefault();
   const from = document.getElementById("from");

@@ -46,9 +46,55 @@
         <span class="demo-label">DEMO FLIGHT SEARCH</span>
       </div>
       <form class="flight-form" id="flightForm">
-        <label class="field"><span>FROM</span><select id="from" required><option value="KUL">Kuala Lumpur · KUL</option><option value="FRA">Frankfurt · FRA</option><option value="LHR">London · LHR</option><option value="NRT">Tokyo · NRT</option></select></label>
-        <button class="swap-button" type="button" id="swap" aria-label="Swap origin and destination">⇄</button>
-        <label class="field"><span>TO</span><select id="to" required><option value="NRT">Tokyo · NRT</option><option value="KUL">Kuala Lumpur · KUL</option><option value="FRA">Frankfurt · FRA</option><option value="LHR">London · LHR</option><option value="JFK">New York · JFK</option></select></label>
+<label class="field"><span>FROM</span><select id="from" required><option value="FRA" selected>Frankfurt · FRA</option></select></label>
+        <label class="field"><span>TO</span><select id="to" required>
+          <option value="AEP">Buenos Aires · AEP</option>
+          <option value="AMS">Amsterdam · AMS</option>
+          <option value="ATH">Athens · ATH</option>
+          <option value="BWI">Baltimore · BWI</option>
+          <option value="BSB">Brasília · BSB</option>
+          <option value="BRQ">Brno · BRQ</option>
+          <option value="BUD">Budapest · BUD</option>
+          <option value="CAI">Cairo · CAI</option>
+          <option value="CLT">Charlotte · CLT</option>
+          <option value="CPH">Copenhagen · CPH</option>
+          <option value="CJU">Jeju · CJU</option>
+          <option value="DUB">Dublin · DUB</option>
+          <option value="FMO">Münster · FMO</option>
+          <option value="GYD">Baku · GYD</option>
+          <option value="GUM">Guam · GUM</option>
+          <option value="HEL">Helsinki · HEL</option>
+          <option value="HKG">Hong Kong · HKG</option>
+          <option value="HND">Tokyo · HND</option>
+          <option value="HNL">Honolulu · HNL</option>
+          <option value="IAD">Washington · IAD</option>
+          <option value="JFK">New York · JFK</option>
+          <option value="KUL">Kuala Lumpur · KUL</option>
+          <option value="LHR">London · LHR</option>
+          <option value="LIS">Lisbon · LIS</option>
+          <option value="LPA">Gran Canaria · LPA</option>
+          <option value="LUX">Luxembourg · LUX</option>
+          <option value="MAD">Madrid · MAD</option>
+          <option value="MEM">Memphis · MEM</option>
+          <option value="OSL">Oslo · OSL</option>
+          <option value="PEK">Beijing · PEK</option>
+          <option value="PIT">Pittsburgh · PIT</option>
+          <option value="PMO">Palermo · PMO</option>
+          <option value="PRG">Prague · PRG</option>
+          <option value="PRN">Pristina · PRN</option>
+          <option value="PVG">Shanghai · PVG</option>
+          <option value="RMF">Marsa Alam · RMF</option>
+          <option value="SJJ">Sarajevo · SJJ</option>
+          <option value="SEA">Seattle · SEA</option>
+          <option value="STO">Stockholm · STO</option>
+          <option value="TUN">Tunis · TUN</option>
+          <option value="VIE">Vienna · VIE</option>
+          <option value="WAW">Warsaw · WAW</option>
+          <option value="WRO">Wrocław · WRO</option>
+          <option value="ZRH">Zurich · ZRH</option>
+          <option value="FCO">Rome · FCO</option>
+          <option value="CDG">Paris · CDG</option>
+        </select></label>
         <label class="field"><span>DEPARTURE</span><input type="date" id="departure" required></label>
         <label class="field"><span>TRAVELLERS</span><select id="travellers"><option>1 traveller</option><option>2 travellers</option><option>3 travellers</option><option>4 travellers</option></select></label>
         <button class="button button-red search-button" type="submit">Search flights <span>→</span></button>
